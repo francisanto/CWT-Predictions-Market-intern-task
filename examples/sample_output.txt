@@ -1,0 +1,12 @@
+Event: Will the Democratic candidate win the next US election?
+Generated: 2026-04-06T14:12:01.100220Z
+Top traders:
+1. KALSHI_TRADER_001 (kalshi) niches=['Weather', 'Politics'] score=0.553
+2. 0xA91...2f3 (polymarket) niches=['Politics', 'Macro'] score=0.5848
+
+Rationale:
+OpenRouter key not configured. Fallback reasoning: prioritize traders with
+higher consistency and niche match.
+
+Feedback saved.
+

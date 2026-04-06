@@ -1,0 +1,6 @@
+Command:
+PYTHONPATH=src python run.py run --event "Will the Democratic candidate win the next US election?"
+
+Then feedback:
+PYTHONPATH=src python run.py feedback --event "Will the Democratic candidate win the next US election?" --trader-id "0xA91...2f3" --pnl 7.2 --outcome win
+
